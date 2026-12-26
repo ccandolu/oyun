@@ -30,3 +30,50 @@ aside{position:absolute;right:max(14px,env(safe-area-inset-right));top:50%;trans
 #panel select{min-height:29px;margin:2px 0;padding:4px}#panel .row{margin:2px 0}#panel button.primary{margin:2px 0}#panel .links button{min-height:26px}#panel .row button{min-height:30px}
 }
 @media (max-height:500px) and (min-width:705px){#goal{top:10px;left:max(64px,calc(env(safe-area-inset-left) + 42px));transform:none;white-space:normal;max-width:24vw;font-size:10px;padding:4px 7px}}
+:root{--bg:#09171bef;--gold:#edc484;--ivory:#fff3db;--line:#c19e637a}
+button,select,#panel,#info,#goal,#mini,#note,#total,nav{border-radius:3px}
+#hud{box-shadow:inset 0 0 11vmin 1vmin #1a100b55}
+#overlay.title{background:linear-gradient(90deg,#030e14f7,#06151dde 26%,#0b121922 68%),url('banner.jpg') center/cover;padding-left:7vw}
+.title #panel{background:none;border:none;box-shadow:none;padding:10px;width:min(450px,96vw)}
+.title h1{font:normal clamp(42px,6vw,79px) Georgia,serif;letter-spacing:.082em;margin:7px 0 22px;color:#fceac5;text-shadow:0 3px 20px #0008}
+.title .kicker{letter-spacing:5px}
+.title .grid button{padding:16px;font-size:19px}
+.title .grid small{letter-spacing:2px;font:600 11px Arial;margin-bottom:6px}
+.title p{color:#f5e9d4;text-shadow:0 1px 4px black}
+.title #go{padding:16px;letter-spacing:1px}
+button.active,button.primary,button:hover{background:linear-gradient(114deg,#ffe8b2,#cb9752);color:#241d18}
+.title .links button{background:none;color:var(--gold)}
+#groups{position:absolute;left:max(14px,env(safe-area-inset-left));top:47%;transform:translateY(-50%);display:grid;gap:4px;grid-template-columns:repeat(2,1fr)}
+#groups button{position:relative;min-height:0;width:42px;height:44px;padding:0;font-size:22px}
+#groups b{position:absolute;bottom:0;left:0;height:3px;background:#99c974}
+body:not(.three) #spinL,body:not(.three) #spinR{display:none}
+@media(max-width:760px),(max-height:620px){
+#groups{gap:2px;left:max(6px,env(safe-area-inset-left))}
+#groups button{width:32px;height:32px;font-size:17px}
+#overlay.title{padding:0 3vw}
+.title h1{font-size:44px;margin:4px 0 8px}
+.title .grid button{padding:9px;font-size:15px}
+.title #go{padding:9px}
+}
+@media(max-width:610px){#overlay.title{background-position:70% 50%;background-image:linear-gradient(0deg,#04131afb 15%,#06131cb0 65%,#08101411),url('banner.jpg');align-items:end;padding-bottom:5vh}.title #panel{padding:9px}.title p{font-size:14px;margin:10px 0}.title .grid button{padding:12px}.title button{min-height:40px}#groups{top:43%}}
+@media(max-height:490px){#overlay.title{padding:0 3vw;align-items:center}.title .grid small{margin-bottom:0}.title #go{padding:5px}#groups{grid-template-columns:repeat(3,1fr)}aside{top:47%;gap:3px}aside button{min-height:31px}}
+.cinema #hud{visibility:hidden}
+#tools{position:absolute;left:max(14px,env(safe-area-inset-left));top:18%;display:flex;gap:4px}
+#tools button{padding:7px 9px;font-size:12px;min-height:34px}
+.title h1{margin:0 0 9px;font-size:clamp(33px,5vw,67px)}
+.title #panel{width:min(475px,96vw);scrollbar-width:thin}
+.title #panel select{background:#0a181ce8}
+#land{width:100%;margin:12px 0;cursor:crosshair}
+.locked footer,.locked #groups,.locked #special,.review #hud>*:not(header),.review header>*:not(#menu){display:none}
+.review #menu{width:auto;padding:7px 14px;font-size:0}
+.review #menu:after{content:'Tekrardan çık';font-size:14px}
+#review{margin-left:6px}
+@media(max-height:650px){#tools{top:16%;left:8px}#tools button{padding:4px 6px;min-height:25px}#groups{top:51%}.title #panel{width:min(500px,82vw)}.title #panel .row{margin:2px 0}.title #panel select{min-height:26px;padding:3px}}
+@media(max-height:395px){#tools{top:14%;left:4px}#groups{top:51%}#groups button{width:30px;height:29px}}
+
+#meteo{position:absolute;right:16px;top:68px;max-width:25vw;font:600 12px Arial;color:#fff2ce;background:#0a1418d9;padding:7px 11px;box-shadow:0 3px 15px #0003;pointer-events:none}
+@media(max-width:860px),(max-height:560px){#meteo{display:none}}
+#groups button,aside button{background-color:#11191ee6}
+#groups button.active{background:linear-gradient(#ffdfa4,#c3975b)}
+#hud #total,#hud nav{background:linear-gradient(170deg,#162128f9,#0e1419f9);border-top:1px solid #dfb765}
+#hud #info{font-size:12px;letter-spacing:.2px}

@@ -1,13 +1,13 @@
 <!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>MEYDAN • Savaş Atlası</title>
-<link rel="stylesheet" href="style.css"><body>
+<link rel="stylesheet" href="style.css"><body><img id="stone" src="stone.jpg" hidden alt=""><audio preload="none" id="cue0" src="e0.mp3"></audio><audio preload="none" id="cue1" src="e1.mp3"></audio><audio preload="none" id="cue2" src="e2.mp3"></audio><audio id="music" src="march.mp3" loop preload="none"></audio><img id="texture" src="field.jpg" hidden alt="">
 <canvas id="world"></canvas><canvas id="game"></canvas>
 <div id="hud" hidden>
 <header><button id="menu" aria-label="Menü">☰</button><div id="total"></div><div class="row"><button id="view">3D</button><button id="speed">1×</button><button id="pause">Ⅱ</button></div></header>
-<div id="goal"></div><div id="note"></div>
-<aside><button id="plus">+</button><button id="minus">−</button><button id="reset">◎</button></aside>
+<div id="meteo"></div><div id="goal"></div><div id="note"></div>
+<aside><button id="spinL" aria-label="Sola döndür">↶</button><button id="spinR" aria-label="Sağa döndür">↷</button><button id="plus">+</button><button id="minus">−</button><button id="reset">◎</button></aside>
 <canvas id="mini" width="300" height="176"></canvas>
-<footer><div id="info"></div><nav><button id="all">Tümü</button><button id="move">➜ İlerle</button><button id="attack">⚔ Hücum</button><button id="hold">⛨ Savun</button></nav></footer>
+<div id="tools"><button id="orders">Taktik</button><button id="tail">Takip</button></div><div id="groups"></div><footer><div id="info"></div><nav><button id="all">Tümü</button><button id="form">Hat</button><button id="move">İlerle</button><button id="attack">Hücum</button><button id="hold">Savun</button></nav></footer>
 <button id="special"></button>
 </div>
 <div id="overlay"><section id="panel"></section></div>
-<script src="three.min.js"></script><script src="map.js"></script><script src="scene.js"></script><script src="game.js"></script></body></html>
+<script src="three.min.js"></script><script src="map.js"></script><script src="models.js"></script><script src="scene.js"></script><script src="game.js"></script><script src="atlas.js"></script><script src="physics.js"></script></body></html>
